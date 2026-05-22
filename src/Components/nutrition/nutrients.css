@@ -8,6 +8,7 @@ body {
   font-family: "Amiri", serif;
   background-color: #1c204e;
   color: #fff;
+  
 }
 
 /* Responsive Styling */
@@ -44,18 +45,17 @@ body {
 
 
 /* Nutrients Section */
+.nutrients-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
 .nutrients {
   display: flex;
+  gap: 20px;
   justify-content: center;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 65px;
-  width: fit-content;
-  height: auto;
-  padding: 20px;
-  margin: 0 auto;
 }
-
 .card {
   position: relative;
   width: 200px;

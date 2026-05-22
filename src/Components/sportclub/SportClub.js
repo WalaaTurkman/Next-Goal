@@ -20,8 +20,8 @@ function Sportclub () {
     setSelectedCity(event.target.value);
   };
     return (
-      <div>
-        <h1> أندية كرة القدم</h1>
+      <div className="sporttclub">
+        <h1> الأندية المحلية</h1>
         <form>
           <label htmlFor="cities">ما هي مدينتك ؟</label>
           <select id="cities" name="cities" onChange={selectChange}>

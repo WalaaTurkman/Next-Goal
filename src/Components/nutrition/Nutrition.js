@@ -11,7 +11,10 @@ function Nutrition(){
                   إذ توفر التغذية الطاقة لبذل الجهد وتساعد على بناء العضلات واستعادتها.
                  تناول وجبات متوازنة وشرب الماء يعزز الأداء الرياضي ويحافظ على النشاط والحيوية
                 </p>
-                <button>الأصناف</button>
+                <button
+                  onClick={() => {
+                    document.getElementById("circle-cards").scrollIntoView({ behavior: "smooth" });
+                  }}>الأصناف</button>
             </div>
         </div>
     );

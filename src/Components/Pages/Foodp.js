@@ -1,18 +1,18 @@
 import React from "react";
 import Navbar from '../navbar/Navbar';
 import Nutrition from "../nutrition/Nutrition";
-import Food from "./Food";
-
+import Nutrients from "../nutrition/Nutrients";
+import Bmi from "../nutrition/Bmi";
 function Home() {
   return (
-    <>
+    <div dir="ltr">
     <Navbar/>
     <Nutrition/>
-    <>
     <Nutrients/>
-    </>
-    <Food/>
-    </>
+    <Bmi/>
+
+    </div>
+
   );
 }
 

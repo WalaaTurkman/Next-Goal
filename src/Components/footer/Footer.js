@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from 'react-router-dom';
 import './footer.css';
 function Footer () {
     return (
@@ -7,8 +8,8 @@ function Footer () {
             <div className="col">
                 <h1>NextGoal</h1>
                 <p>
-                    A sports website that brings together various information in one place for easy access. 
-                    It is a website that targets all age groups, each according to their favorite sport.
+                موقع رياضي يجمع بين مختلف المعلومات في مكان واحد لسهولة الوصول إليها. يستهدف الموقع جميع الفئات العمرية،
+                 كلٌ حسب رياضته المفضلة.
                 </p>
             </div>  
 
@@ -22,10 +23,10 @@ function Footer () {
             <div className="col">
                 <h3>Links <div className="underline"><spane></spane></div></h3>
                 <ul className="list">
-                    <li><a href="">Home</a></li>
-                    <li><a href="">Nutrition</a></li>
-                    <li><a href="">Clubs Locations</a></li>
-                    <li><a href="">Sports</a></li>
+                    <li><Link to="/">الصفحة الرئيسية</Link></li>
+                       <li><Link to="/Foodp">التغذية</Link></li>
+                       <li><Link to="/clubs">أماكن الأندية</Link></li>
+                   
                 </ul>
             </div>
             <div className="col">

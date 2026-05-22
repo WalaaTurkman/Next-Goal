@@ -1,5 +1,5 @@
 import React from "react";
-
+import Heartbtn from "../heartbtn/Heartbtn";
  const Content = () => {
     return (
 
@@ -32,8 +32,9 @@ import React from "react";
 
         <div id="c1">
      <h2 className="city">            مدينة الخليل :
+     <Heartbtn/>
      </h2>
- 
+
       <p>
      <b>   
        كرة القدم:
@@ -67,11 +68,10 @@ import React from "react";
      <div id="c2">
      <h3 className="city">
         نابلس:
+        <Heartbtn/>
      </h3>
     
      <p>
-     
-   
    
        <b>كرة القدم:</b>    
            <br/>
@@ -99,6 +99,7 @@ import React from "react";
     <li>
     <div id="c3">
     <h4 className="city">        قلقيلية:
+    <Heartbtn/>
     </h4>
     
         <p>
@@ -119,11 +120,10 @@ import React from "react";
 
 <li>
        <div id="c4">
-
-
-
     <h5 className="city">        القدس:
+    <Heartbtn/>
  </h5>
+
     <p>
         <b>    كرة القدم:   </b>
     <br/>
@@ -154,8 +154,9 @@ import React from "react";
 <div id="c5">
  <p className="city">  
   <b>  طولكرم:</b>
+  <Heartbtn/>
  </p>
-
+ 
  <p>
  <b> كرة القدم:</b>
     <br/>
@@ -176,7 +177,7 @@ import React from "react";
 <div id="c6">
 <p className="city">  
  <b>  رام الله :</b>
- 
+ <Heartbtn/>
 </p>
 
 <p>
@@ -198,8 +199,9 @@ import React from "react";
 
 
  <div id="c7">
-    <p className="city">  
+    <p className="city">
      <b> طوباس:</b>
+     <Heartbtn/>
      
      </p>
 
@@ -218,6 +220,7 @@ import React from "react";
     <div id="c8">
         <p className="city">  
          <b>  بيت لحم:</b>
+         <Heartbtn/>
          
         </p>
     
@@ -243,6 +246,7 @@ import React from "react";
     <div id="c9">
         <p className="city">  
          <b>  جنين:</b>
+         <Heartbtn/>
          
         </p>
     
@@ -266,14 +270,8 @@ import React from "react";
 
 
 </div>
+
 </div>
-
-
-
-
-
-    
-    
        
     );
  }; 

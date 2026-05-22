@@ -16,7 +16,7 @@ function Home() {
             muted
             playsInline
             className="back-vid"
-            src="./assets/videos/FootballStadium.mp4"/>
+            src="./assets/videos/Vidintro.mp4"/>
             
         </div>
         <div className="heading-Sport">
@@ -25,6 +25,7 @@ function Home() {
         </div>
       </div>
       <Cardn/>
+
       <Footer/>
     </>
   );

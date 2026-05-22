@@ -1,4 +1,4 @@
-div {
+.sporttclub {
     margin: 20px auto;
     padding: 20px;
     max-width: 400px;
@@ -9,18 +9,18 @@ div {
   }
   
   
-  h1 {
+  .sporttclub h1 {
     text-align: center;
     color: #333;
     font-family: 'Arial', sans-serif;
   }
   
   
-  label {
+.sporttclub label {
     display: block;
     margin-bottom: 10px;
-    font-size: 16px;
-    color: #555;
+    font-size: 19px;
+    color: #555555;
   }
   
   
@@ -28,7 +28,7 @@ div {
     width: 100%;
     padding: 8px 12px;
     font-size: 16px;
-    border: 1px solid #ccc;
+    border: 1px solid #ffcd27;
     border-radius: 4px;
     background-color: #fff;
     outline: none;
@@ -36,32 +36,14 @@ div {
   }
   
   select:focus {
-    border-color: #007BFF;
+    border-color: #044d01;
     box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
   }
   
-  
-  button {
-    width: 100%;
-    padding: 10px 15px;
-    font-size: 16px;
-    color: #fff;
-    background-color: #007BFF;
-    border: none;
-    border-radius: 4px;
-    cursor: pointer;
-    transition: background-color 0.3s;
-  }
-  
-  button:hover {
-    background-color: #0056b3;
-  }
-  
-  
-  p {
+  .sporttclub p {
     margin-top: 20px;
     font-size: 18px;
     font-weight: bold;
-    color: #007BFF;
+    color: #003f83;
     text-align: center;
   }

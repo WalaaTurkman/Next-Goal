@@ -1,7 +1,7 @@
-import React, { useState, useEffect } from "react";
-import "./Card.css";
+import React, { useState } from "react";
+import './Foodcards.css'
 
-const Card = ({ image, title, intro, info }) => {
+const Foodcards = ({ image, title, intro, info }) => {
   const [isExpanded, setIsExpanded] = useState(false);
 
 
@@ -10,7 +10,7 @@ const Card = ({ image, title, intro, info }) => {
   };
 
   return (
-    <div className={`card ${isExpanded ? "expanded" : ""}`}>
+    <div dir='rtl' className={`card1 ${isExpanded ? "expanded" : ""}`}>
       <img src={image} className="card-img-top" alt={`Image for ${title}`} />
       <div className="card-body">
         <div className="card-head">
@@ -30,5 +30,4 @@ const Card = ({ image, title, intro, info }) => {
   );
 };
 
-export default Card;
-
+export default Foodcards;

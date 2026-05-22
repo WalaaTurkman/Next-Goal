@@ -1,3 +1,5 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400;1,700&family=Readex+Pro:wght@160..700&display=swap');
 footer {
     width: 100%;
     position: absolute;
@@ -6,8 +8,12 @@ footer {
     padding: 100px 0 30px;
     font-size: 16px;
     line-height: 20px;
+    font-family:  "Amiri", serif;
 }
-
+.col p{
+    margin-top: 20px;
+    
+}
 .row{
     width: 85%;
     margin: auto;
@@ -21,6 +27,7 @@ footer {
 .col{
     flex-basis: 25%;
     padding: 10px;
+    
 }
 
 .col:nth-child(2), .col:nth-child(3){
@@ -31,6 +38,7 @@ footer {
     width: fit-content;
     margin-bottom: 40px;
     position: relative;
+    margin-top: 10px;
 }
 
 .email,.phone{
