@@ -27,7 +27,8 @@ Learn More
 Figma design
 Home and login page: https://www.figma.com/board/pzGc6OZPpW7ATlqwuJ5xT5/Untitled?node-id=0-1&t=eNDsdHIm0f9YEmhD-1 Sports page: (https://www.figma.com/board/D3X9ZRXSailxIDmdIHfcPj/Untitled?node-id=0-1&p=f&t=xqS3v3g854smp84q-0)
 
-🔻Next Goal Team Members
+🔻Next Goal Team Members:
+
 Walaa Turkman
 
 Lamis kamal
