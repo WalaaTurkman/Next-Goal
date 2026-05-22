@@ -1,48 +1,74 @@
-NEXT GOAL ⛹🏻‍♂️🥇
-A sports website project can be comprehensive and aims to provide information and resources for individuals interested in sports and healthy nutrition.
+# NEXT GOAL ⛹🏻‍♂️🥇
 
-Main objectives 🚀:
--Encourage a healthy lifestyle: by combining healthy nutrition and sports activities. -Facilitate access to information: provide information about sports clubs, healthy nutrition, and different sports.
+A sports website project that aims to provide information and resources for individuals interested in sports and healthy nutrition.
 
-Main Pages:
-Home Page 🏡: Main Title: "Start Your Healthy Life Journey Today!" -Introduction about the site and its goals. -Quick links to other sections (Nutrition, Sports, Clubs).
+---
 
-Healthy Nutrition Page 🍶:
--Articles about healthy nutrition.
+# 🚀 Main Objectives
 
-Page of Different Sports🏋🏻:
+- Encourage a healthy lifestyle by combining sports activities and healthy nutrition.
+- Facilitate access to information about sports clubs, healthy nutrition, and different sports.
 
-Guide to different sports such as (football, swimming, running, bodybuilding, yoga).
-Rules for each sport.
-Educational videos and basic techniques.
-Sports Club Locations Page:
-Club locations in each city.
-Registration Page:
-Register as a new user.
-Inspiration and Competitive Advantages 🏆❤️‍🔥:
-The site is distinguished by integrating nutrition and sports into one platform.
-Providing Arabic content tailored for users in the Arab world.
+---
 
-Learn More
-Figma design
-Home and login page: https://www.figma.com/board/pzGc6OZPpW7ATlqwuJ5xT5/Untitled?node-id=0-1&t=eNDsdHIm0f9YEmhD-1 Sports page: (https://www.figma.com/board/D3X9ZRXSailxIDmdIHfcPj/Untitled?node-id=0-1&p=f&t=xqS3v3g854smp84q-0)
+# 🏡 Main Pages
 
-🔻Next Goal Team Members:
+## Home Page
+- Main title: **"Start Your Healthy Life Journey Today!"**
+- Introduction about the site and its goals.
+- Quick links to other sections:
+  - Nutrition
+  - Sports
+  - Clubs
 
-Walaa Turkman
+## Healthy Nutrition Page 🍶
+- Articles about healthy nutrition.
 
-Lamis kamal
+## Different Sports Page 🏋🏻
+Guides for different sports such as:
+- Football
+- Swimming
+- Running
+- Bodybuilding
+- Yoga
 
-Reem deek
+Features:
+- Rules for each sport.
+- Educational videos.
+- Basic techniques.
 
-nejma aljamal
+## Sports Club Locations Page 📍
+- Club locations in each city.
 
-Salah kazlak
+## Registration Page 📝
+- Register as a new user.
 
-Abdalla Raslan
+---
 
-Mohammad shanaa
+# 🏆 Inspiration & Competitive Advantages
 
-Osama Adnan
+- Integrating nutrition and sports into one platform.
+- Providing Arabic content tailored for users in the Arab world.
 
-11am-grp5-repo
+---
+
+# 🎨 Figma Design
+
+## Home & Login Page
+https://www.figma.com/board/pzGc6OZPpW7ATlqwuJ5xT5/Untitled?node-id=0-1&t=eNDsdHIm0f9YEmhD-1
+
+## Sports Page
+https://www.figma.com/board/D3X9ZRXSailxIDmdIHfcPj/Untitled?node-id=0-1&p=f&t=xqS3v3g854smp84q-0
+
+---
+
+# 👥 Next Goal Team Members
+
+- Walaa Turkman
+- Lamis Kamal
+- Reem Deek
+- Nejma Aljamal
+- Salah Kazlak
+- Abdalla Raslan
+- Mohammad Shanaa
+- Osama Adnan
